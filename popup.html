@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>WeLib Auto</h1>
+      <label class="switch">
+        <input id="enabled" type="checkbox" />
+        <span></span>
+      </label>
+    </header>
+
+    <p id="status" class="status"></p>
+
+    <button id="rescan">Procurar arquivo nesta aba</button>
+
+    <h2>Recentes</h2>
+    <ul id="recent"></ul>
+
+    <footer>
+      <button id="clear" class="link">Limpar histórico</button>
+      <a href="https://github.com/BrunoPelegrini27/welib-auto" target="_blank" rel="noreferrer">GitHub</a>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
